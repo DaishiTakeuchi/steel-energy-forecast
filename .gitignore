@@ -1,0 +1,6 @@
+# ข้อมูลและไฟล์โมเดล ห้ามอัปขึ้น GitHub
+*.csv
+*.pkl
+*.npy
+*.joblib
+.ipynb_checkpoints/
